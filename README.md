@@ -1,10 +1,10 @@
 # homebrew-tap
 
-Homebrew casks for [allele](https://github.com/ibrhmkoz/allele), mutation
+Homebrew casks for [alel](https://github.com/ibrhmkoz/alel), mutation
 testing for Go.
 
 ```
-brew install ibrhmkoz/tap/allele
+brew install ibrhmkoz/tap/alel
 ```
 
-The casks are written by allele's release workflow; do not edit them here.
+The casks are written by alel's release workflow; do not edit them here.
